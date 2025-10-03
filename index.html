@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Stop Watch App</title>
+    <style>
+        body {
+            background-image: url(https://media.istockphoto.com/id/1410072132/vector/futuristic-sci-fi-glowing-hud-time-fading-abstract-time-machine-and-polygon-hi-tech.jpg?s=612x612&w=0&k=20&c=HHkKnTeojU9jQz4vbscdNx_YY70Ops63PHBxDY7XGxA=);
+            text-align: center;
+
+        }
+
+        h1 {
+            width: 50px;
+            height: 50px;
+            background-color: black;
+            color: white;
+            display: inline-block;
+            border-radius: 50%;
+            margin-top: 120px;
+            font-size: 40px;
+        }
+
+        h2 {
+            font-size: 50px;
+            background-color: rgb(1, 158, 206);
+            color: rgb(0, 0, 0);
+        }
+
+button:hover{background-color: rgb(0, 174, 255);}
+button{width: 80px;
+    height: 20px;
+border-radius: 20%;
+
+}
+
+    </style>
+</head>
+
+<body>
+    <h2>Stop Watch Application</h2>
+
+    <div>
+        <h1 id="hour">0</h1>
+        <h1 id="min">0</h1>
+        <h1 id="sec">0</h1>
+        <h1 id="msec">0</h1>
+    </div>
+
+    <div>
+        <button id="startBtn" onclick="start()">Start</button>
+        <button onclick="stop()">Stop</button>
+        <br>
+        <button onclick="reset()">Reset</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
